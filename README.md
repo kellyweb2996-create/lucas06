@@ -2,8 +2,8 @@
 
 감성컴퓨팅 2026학년도 2학기 기말 과제 · 한국 근대시 15편의 정서를 **감정 사전**으로 분석하고 시각화하며, 앱에 싣지 않은 작품까지 넓혀 **비슷한 감성의 시를 찾아 주는** 정적 웹앱입니다.
 
-- **웹앱 주소 (GitHub Pages)**: https://kellyweb2996-create.github.io/korean-poetry-emotion-map/
-- **GitHub 저장소**: https://github.com/kellyweb2996-create/korean-poetry-emotion-map
+- **웹앱 주소 (GitHub Pages)**: https://kellyweb2996-create.github.io/lucas06/
+- **GitHub 저장소**: https://github.com/kellyweb2996-create/lucas06
 - **분석 방식**: 방식 1 (브라우저). 페이지를 열 때 JavaScript가 감정 사전으로 계산합니다.
 - **사용 기술**: HTML5, CSS3, JavaScript(ES2020). 외부 라이브러리 없이 차트를 모두 SVG와 Canvas로 직접 그렸고, Google Fonts(Gowun Batang, IBM Plex Sans KR)만 불러옵니다.
 - **서버, API 키, 로그인**: 없음
@@ -170,9 +170,9 @@ F-09는 앱에 실은 15편 안에서만 추천합니다. 여기에 더해, **�
 └── .nojekyll    GitHub Pages가 Jekyll 처리를 하지 않도록 함
 ```
 
-1. GitHub에 **Public** 저장소 `korean-poetry-emotion-map`을 만들고 위 파일 3개를 올립니다. `.nojekyll`은 숨김 파일이니 빠뜨리지 마세요.
+1. GitHub에 **Public** 저장소 `lucas06`을 만들고 위 파일 3개를 올립니다. `.nojekyll`은 숨김 파일이니 빠뜨리지 마세요.
 2. **Settings → Pages**에서 Branch `main`, 폴더 `/ (root)`를 고르고 Save를 누릅니다.
-3. 1~2분 뒤 `https://kellyweb2996-create.github.io/korean-poetry-emotion-map/`에서 열리는지 확인합니다.
+3. 1~2분 뒤 `https://kellyweb2996-create.github.io/lucas06/`에서 열리는지 확인합니다.
 4. 열리지 않으면 **Actions** 탭에서 *pages build and deployment*가 성공했는지 확인합니다.
 
 로컬에서는 `index.html`을 더블클릭해도 동작합니다. 화면 테마 선택은 브라우저의 localStorage에 저장되며, 저장할 수 없는 환경에서도 앱은 정상 동작합니다.
